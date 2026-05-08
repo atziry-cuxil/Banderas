@@ -1,0 +1,54 @@
+/* body {
+    border: 1px solid black;
+} */
+ body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+ }
+.posicion {
+    background-color: white;
+    width: 960px;
+    height: 660px;
+    border: 1px solid black;
+    /* margin: 50px auto; */
+    /* position: relative;
+    /* top: 50px; 
+    left: 400px; */
+
+}
+.uno {
+    width: 300px;
+    height: 300px;
+    background-color: red;
+    float: left;
+    margin-right: 30px;
+    margin-bottom: 30px;
+}
+.dos {
+    width: 600px;
+    height: 300px;    
+    background-color: red;
+    float: left;
+    margin-left: 30px;
+    margin-bottom: 30px;
+}
+.tres {
+    width: 300px;
+    height: 300px;
+    background-color: red;
+    clear: left;
+    float: left;
+    margin-top: 30px;
+    margin-right: 30px;
+}
+.cuatro {
+    width: 600px;
+    height: 300px;
+    background-color: red;
+    float: left;
+    margin-left: 30px;
+    margin-top: 30px;
+}

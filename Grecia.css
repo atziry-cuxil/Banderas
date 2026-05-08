@@ -1,0 +1,57 @@
+
+.principal {
+    height: 600px;
+    width: 900px;
+    border: 1px solid black;
+    margin: 50px auto;
+}
+.lineaAzul {
+    width: 900px;
+    height: 66.66px;
+    background-color: blue;
+}
+.lineaBlanca {
+    width: 900px;
+    height: 66.66px;
+    background-color: white;
+}
+.pequeño {
+    width: 333px;
+    height: 333.3px;
+    background-color:white;
+    position: absolute;
+}
+.uno {
+    width: 133.50px;
+    height: 133.50px;
+    margin-right: 33px;
+    margin-bottom: 33px;
+    background-color: blue;
+    float: left;
+}
+.dos {
+    width: 133.50px;
+    height: 133.50px;
+    margin-left: 33px;
+    margin-bottom: 33px;
+    background-color: blue;
+    float: left;
+}
+.tres {
+    width: 133.50px;
+    height: 133.50px;
+    margin-right: 33px;
+    margin-top: 33px;
+    background-color: blue;
+    clear: left;
+    float: left;
+}
+.cuatro {
+    width: 133.50px;
+    height: 133.50px;
+    margin-left: 33px;
+    margin-top: 33px;
+    background-color: blue;
+    float: left;
+
+}
